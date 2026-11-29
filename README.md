@@ -579,7 +579,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Hume EVI**](https://www.hume.ai/) — emotion-aware voice AI.
 * [**Suno v4**](https://www.suno.ai/) — music generation.
 * [**Udio**](https://www.udio.com/) — music generation.
-* * [SFXMint](https://sfxmint.com/) — free AI-generated CC0 sound effects for apps, games, and videos.
+* [SFXMint](https://sfxmint.com/) — free AI-generated CC0 sound effects for apps, games, and videos.
 
 ### Writing & Content
 
