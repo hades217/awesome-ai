@@ -20,7 +20,7 @@ By participating, you agree to abide by our [Code of Conduct](CODE_OF_CONDUCT.md
 - **Active AI tools, courses, libraries, papers, communities** — must be alive and useful
 - **Updates to existing entries** — URLs change, projects rebrand
 - **Section reorganization** — for clarity
-- **Australia-specific resources** — use the [Australia AI Scene](README.md#-australia-ai-scene) section
+- **Australia-specific resources** — use the [Australia](README.md#-australia) section under Country Scenes
 - **Bug fixes** — typos, broken links, formatting
 
 ## What we don't accept ❌
@@ -42,7 +42,7 @@ By participating, you agree to abide by our [Code of Conduct](CODE_OF_CONDUCT.md
 - **Direct link to homepage**, not landing page redirects or affiliate URLs
 - Format: `* [Name](url) — short description (≤ 100 chars)`
 - For especially important entries, **bold the name**: `* [**Name**](url) — ...`
-- Title-case the link name where appropriate ([title-casing reference](http://title-casing.com))
+- Title-case the link name where appropriate
 - Trailing whitespace stripped (most editors do this automatically)
 - Add to the **bottom of the relevant section** unless ordering by importance
 
@@ -71,7 +71,7 @@ We aim to review PRs within **7 days**. If yours has been pending longer, feel f
 
 ## Recognition
 
-All contributors are listed in [CONTRIBUTORS.md](CONTRIBUTORS.md). Top contributors are featured in our annual "Awesome AI Year in Review" post on [JR Academy Blog](https://jracademy.ai/blog).
+Top contributors are featured in our annual "Awesome AI Year in Review" post on [JR Academy Blog](https://jracademy.ai/blog).
 
 If you've made a substantial contribution (a new section / 10+ entries / major reorganization), feel free to add yourself to the [Maintainers](#maintainers) section.
 
@@ -79,8 +79,7 @@ If you've made a substantial contribution (a new section / 10+ entries / major r
 
 ## Questions?
 
-- Open a [Discussion](https://github.com/hades217/awesome-ai/discussions) for general questions
-- Open an [Issue](https://github.com/hades217/awesome-ai/issues/new/choose) for specific problems
+- Open an [Issue](https://github.com/hades217/awesome-ai/issues/new/choose) for specific problems or questions
 - Email [hello@jracademy.ai](mailto:hello@jracademy.ai) for anything else
 
 Thank you for keeping this list awesome! 🌟

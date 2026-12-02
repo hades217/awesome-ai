@@ -60,7 +60,7 @@
 16. [🎤 会议与活动](#-会议与活动)
 17. [💼 AI 求职](#-ai-求职)
 18. [🌐 城市 AI 社区](#-城市-ai-社区)
-19. [🌍 各国 AI 圈](#-各国-ai-圈) — 美国 / 中国 / 澳洲 / 马来西亚 / 新加坡
+19. [🌍 各国 AI 圈](#-各国-ai-圈) — 美国 / 中国 / 澳洲 / 马来西亚 / 新加坡 / 英国
 20. [🤖 机器人与具身智能](#-机器人与具身智能)
 21. [贡献](#贡献)
 
@@ -211,6 +211,7 @@
 * [**Together AI**](https://www.together.ai/) ⭐ — 开源模型托管 API。
 * [**Groq**](https://groq.com/) ⭐ — LPU 极速推理。
 * [**Cerebras Inference**](https://inference.cerebras.ai/) 🆕 — Wafer-scale 极速推理。
+* [**UnoRouter**](https://unorouter.com/) — OpenAI 兼容网关，一个 API Key 接入 200+ 主流大模型。
 * [**Modal**](https://modal.com/) — 无服务器 GPU。
 * [**腾讯云 TI-ONE**](https://cloud.tencent.com/product/tione) 🇨🇳 — 腾讯云 AI 训练推理平台。
 * [**阿里云 PAI**](https://www.aliyun.com/product/bigdata/learn) 🇨🇳 — 阿里云 AI 平台。
@@ -539,6 +540,7 @@
 * [**Pika 2.0**](https://pika.art/)
 * [**HeyGen**](https://www.heygen.com/) — AI 数字人 + 翻译。
 * [**Synthesia**](https://www.synthesia.io/) — 企业级 AI 视频。
+* [**VideoOverlayKit**](https://github.com/alichherawalla/video-overlay-kit) — 基于 MCP 与 Remotion 生成短视频 4–6 秒动态 B-roll 叠层（MIT 开源，本地运行）。
 * [**ElevenLabs**](https://elevenlabs.io/) ⭐ — 语音克隆。
 * [**Suno**](https://www.suno.ai/) — AI 音乐。
 
@@ -578,6 +580,7 @@
 
 * [Teal](https://www.tealhq.com/) — AI 简历 + 求职追踪。
 * [Rezi](https://www.rezi.ai/) — ATS 优化 AI 简历。
+* [ResumeAI](https://withresumeai.com/) — 免费 ATS 检测与 AI 简历生成工具。
 * [ResumeWorded](https://resumeworded.com/) — AI 简历 + LinkedIn 反馈。
 * [Kickresume](https://www.kickresume.com/)
 * [JobPin AI](https://jobpin.ai/) — AI 简历修改、ATS 优化、岗位匹配。
@@ -697,6 +700,7 @@
 * [**Anthropic Builder Summit**](https://www.anthropic.com/events) — Anthropic 开发者活动。
 * [**OpenAI DevDay**](https://devday.openai.com/) — OpenAI 开发者日。
 * [**HuggingFace Events**](https://huggingface.co/events) — 社区活动。
+* [**AI Talks**](https://aietalks.com/) — 按主题与大会检索 AI Engineer 演讲摘要。
 * [JR Academy AI圈](https://jracademy.ai/ai-circle/) — 城市 AI 社区活动与报名。
 
 ### 国内会议 🇨🇳

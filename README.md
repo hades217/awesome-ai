@@ -5,9 +5,9 @@
 [![Last Commit](https://img.shields.io/github/last-commit/hades217/awesome-ai)](https://github.com/hades217/awesome-ai/commits/master)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-**🌐 Language**: [English](README.md)（current） · [简体中文](README.zh.md)
+**🌐 Language**: [English](README.md) (current) · [简体中文](README.zh.md)
 
-> A community-curated list of artificial intelligence resources — foundation models, agent frameworks, AI coding tools, courses, companies, jobs, and country-specific AI scenes (USA, China, Australia, Malaysia, Singapore).
+> A community-curated list of artificial intelligence resources — foundation models, agent frameworks, AI coding tools, courses, companies, jobs, and country-specific AI scenes (USA, China, Australia, Malaysia, Singapore, UK).
 
 Maintained since 2017 by [Lightman Wang](https://github.com/hades217) ([LinkedIn](https://www.linkedin.com/in/lightman-wang/)).
 
@@ -111,14 +111,13 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Cursor**](https://www.cursor.com/) ⭐ 🔥 — AI-first code editor; fork of VS Code.
 * [**Codex CLI (OpenAI)**](https://github.com/openai/codex) 🆕 (80k ⭐) — OpenAI's open-source CLI coding agent.
 * [**GitHub Copilot**](https://github.com/features/copilot) — original AI pair programmer; now agent + Workspace + Spark.
-* [**Windsurf**](https://codeium.com/windsurf) — Codeium's AI editor (acquired by Cognition).
+* [**Windsurf**](https://codeium.com/windsurf) — AI code editor and autocomplete (formerly Codeium; acquired by Cognition).
 * [**Aider**](https://aider.chat/) (44k ⭐) — open-source AI pair programmer in your terminal.
 * [**Continue**](https://continue.dev/) (33k ⭐) — open-source AI coding assistant for VS Code / JetBrains.
 * [**Cline**](https://github.com/cline/cline) (61k ⭐) — autonomous coding agent for VS Code.
 * [**Zed AI**](https://zed.dev/ai) 🆕 — high-performance editor with native AI agent.
 * [**Augment Code**](https://www.augmentcode.com/) — context-aware enterprise coding assistant.
 * [**Cody (Sourcegraph)**](https://sourcegraph.com/cody) — code AI with full-codebase context.
-* [**Codeium / Windsurf**](https://codeium.com/) — free AI autocomplete.
 * [**Tabnine**](https://www.tabnine.com/) — privacy-focused; on-prem option.
 * [**Devin (Cognition)**](https://devin.ai/) — autonomous SWE agent (paid, hosted).
 * [**Bolt.new**](https://bolt.new/) — full-stack web app generation in browser.
@@ -148,7 +147,6 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Strands Agents (AWS)**](https://github.com/strands-agents/sdk-python) 🆕 (6k ⭐) — AWS open-source agent SDK.
 * [**Bedrock AgentCore**](https://aws.amazon.com/bedrock/agentcore/) 🆕 — AWS managed agent runtime.
 * [**Letta (formerly MemGPT)**](https://github.com/letta-ai/letta) (22k ⭐) — agents with persistent memory.
-* [**Inspect AI (UK AISI)**](https://inspect.aisi.org.uk/) — agent eval framework from UK AI Safety Institute.
 
 ### Reusable AI Skills
 
@@ -225,7 +223,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Groq**](https://groq.com/) ⭐ — extremely fast LPU-based inference.
 * [**Fireworks AI**](https://fireworks.ai/) — production inference platform.
 * [**Replicate**](https://replicate.com/) — run open-source models in the cloud.
-* [**UnoRouter**](https://unorouter.com/) — OpenAI-compatible gateway: one API key for 200+ models across OpenAI, Anthropic, Google and more, with usage-based pricing.
+* [**UnoRouter**](https://unorouter.com/) — OpenAI-compatible gateway for 200+ models across major providers with usage-based pricing.
 * [**Modal**](https://modal.com/) — serverless GPU for AI workloads.
 * [**RunPod**](https://www.runpod.io/) — GPU cloud for AI.
 * [**Lambda Cloud**](https://lambdalabs.com/) — GPU cloud focused on AI.
@@ -357,7 +355,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [JR Academy AI Engineer Hub](https://jracademy.ai/learn/ai-engineer) — free chapter-based learning path: MCP, RAG, agents, deployment, with hands-on labs.
 * [JR Academy Prompt Master Hub](https://jracademy.ai/learn/prompt-master) — free prompt engineering chapter-based hub.
 * [JR Academy Vibe Coding](https://jracademy.ai/learn/vibe-coding) — modern AI-augmented development with Cursor / Claude Code.
-* [Awesome AI Engineer (community list)](https://github.com/dair-ai/Mathematics-for-ML) — math foundations.
+* [Mathematics for ML (DAIR.AI)](https://github.com/dair-ai/Mathematics-for-ML) — math foundations for machine learning.
 
 ### Specialized Topics
 
@@ -382,7 +380,6 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 ### Free Aggregators
 
 * [Made With ML](https://madewithml.com/) — production ML foundations.
-* [AI Engineer Roadmap](https://roadmap.sh/ai-engineer) — community-curated path.
 * [Awesome MLOps](https://github.com/visenger/awesome-mlops) — production ML resources.
 
 ---
@@ -573,7 +570,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Synthesia**](https://www.synthesia.io/) — AI video for enterprise.
 * [**Descript**](https://www.descript.com/) — edit audio/video like a doc.
 * [**SummaryTube**](https://summarytube.com) — AI summaries, key moments, and transcripts for YouTube videos.
-* [**VideoOverlayKit**](https://github.com/alichherawalla/video-overlay-kit) — renders 4-6s animated b-roll overlay mp4s for short-form social (LinkedIn / IG Reels / YouTube Shorts / TikTok). AI-driven via MCP: paste your script into Claude Code / Cursor / Codex, the model writes the scene spec and renders the mp4. Remotion + Tabler + Lottie. Free, MIT, local.
+* [**VideoOverlayKit**](https://github.com/alichherawalla/video-overlay-kit) — render 4–6s animated b-roll overlays for short-form social via MCP and Remotion (MIT, local).
 * [**ElevenLabs**](https://elevenlabs.io/) ⭐ — voice cloning and synthesis.
 * [**Cartesia Sonic**](https://www.cartesia.ai/) 🆕 — sub-100ms voice for real-time agents.
 * [**Hume EVI**](https://www.hume.ai/) — emotion-aware voice AI.
@@ -637,7 +634,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 
 * [Teal](https://www.tealhq.com/) — AI resume builder + job tracker.
 * [Rezi](https://www.rezi.ai/) — AI resume builder optimized for ATS.
-* [ResumeAI](https://withresumeai.com/) — Free ATS checker (3/day anonymous, 10/day free account) + AI resume builder; State of ATS 2026 (738/704 portal-verified; Workday 37.9%).
+* [ResumeAI](https://withresumeai.com/) — free ATS checker and AI resume builder with State of ATS 2026 benchmarks.
 * [ResumeWorded](https://resumeworded.com/) — AI resume + LinkedIn profile feedback.
 * [Kickresume](https://www.kickresume.com/) — AI resume and cover letter builder.
 * [JobPin AI](https://jobpin.ai/) — AI resume editing, ATS optimization, and job matching.
