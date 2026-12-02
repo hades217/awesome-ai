@@ -1,0 +1,3 @@
+# URLs that block automated GitHub Actions requests or are intentionally non-checkable
+^https://github\.com/hades217/awesome-ai/stargazers$
+^https://unimateai\.com(/.*)?$
