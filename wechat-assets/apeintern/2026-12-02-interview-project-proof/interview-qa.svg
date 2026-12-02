@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1560" viewBox="0 0 1200 1560">
+  <rect width="1200" height="1560" fill="#0b0d10"/>
+  <rect x="54" y="54" width="1092" height="1452" rx="32" fill="#15191f" stroke="#ff6b18" stroke-width="3"/>
+  <text x="90" y="128" fill="#ff7a22" font-size="28" font-family="Arial, Microsoft YaHei" font-weight="700">INTERVIEW DEEP DIVE</text>
+  <text x="90" y="202" fill="#ffffff" font-size="50" font-family="Arial, Microsoft YaHei" font-weight="800">面试官真正追问的，不是项目名称</text>
+  <text x="90" y="258" fill="#aeb7c3" font-size="30" font-family="Arial, Microsoft YaHei">而是你是否真的参与、思考并推动过结果</text>
+
+  <g font-family="Arial, Microsoft YaHei">
+    <g transform="translate(90,320)"><circle cx="32" cy="32" r="30" fill="#ff6b18"/><text x="22" y="43" fill="#101216" font-size="30" font-weight="800">1</text><text x="84" y="43" fill="#fff" font-size="34" font-weight="700">项目为什么要做？解决了谁的什么问题？</text></g>
+    <g transform="translate(90,406)"><circle cx="32" cy="32" r="30" fill="#ff6b18"/><text x="22" y="43" fill="#101216" font-size="30" font-weight="800">2</text><text x="84" y="43" fill="#fff" font-size="34" font-weight="700">你个人具体负责哪一部分？边界在哪里？</text></g>
+    <g transform="translate(90,492)"><circle cx="32" cy="32" r="30" fill="#ff6b18"/><text x="22" y="43" fill="#101216" font-size="30" font-weight="800">3</text><text x="84" y="43" fill="#fff" font-size="34" font-weight="700">为什么选择这个方案？比较过什么选择？</text></g>
+    <g transform="translate(90,578)"><circle cx="32" cy="32" r="30" fill="#ff6b18"/><text x="22" y="43" fill="#101216" font-size="30" font-weight="800">4</text><text x="84" y="43" fill="#fff" font-size="34" font-weight="700">遇到失败、分歧或返工时，你怎么处理？</text></g>
+    <g transform="translate(90,664)"><circle cx="32" cy="32" r="30" fill="#ff6b18"/><text x="22" y="43" fill="#101216" font-size="30" font-weight="800">5</text><text x="84" y="43" fill="#fff" font-size="34" font-weight="700">结果如何判断？有什么数据或反馈证明？</text></g>
+  </g>
+
+  <line x1="90" y1="780" x2="1110" y2="780" stroke="#353b44" stroke-width="2"/>
+  <text x="90" y="842" fill="#ff7a22" font-size="28" font-family="Arial, Microsoft YaHei" font-weight="700">危险回答 VS 有效回答</text>
+
+  <g font-family="Arial, Microsoft YaHei">
+    <rect x="90" y="884" width="1020" height="170" rx="20" fill="#20252c"/>
+    <text x="122" y="932" fill="#ff7a7a" font-size="25" font-weight="700">✕  我们团队一起完成了这个项目。</text>
+    <text x="122" y="982" fill="#76e0a8" font-size="25" font-weight="700">✓  团队4人，我负责用户反馈分析与需求优先级。</text>
+    <text x="157" y="1023" fill="#d7dde5" font-size="24">分析200+条反馈，归纳5类场景，推动2项进入首版。</text>
+
+    <rect x="90" y="1080" width="1020" height="152" rx="20" fill="#20252c"/>
+    <text x="122" y="1128" fill="#ff7a7a" font-size="25" font-weight="700">✕  这个方案效果比较好。</text>
+    <text x="122" y="1178" fill="#76e0a8" font-size="25" font-weight="700">✓  对比两种方案后，按准确率、时延和成本选择方案B。</text>
+
+    <rect x="90" y="1258" width="1020" height="152" rx="20" fill="#20252c"/>
+    <text x="122" y="1306" fill="#ff7a7a" font-size="25" font-weight="700">✕  项目最后顺利上线了。</text>
+    <text x="122" y="1356" fill="#76e0a8" font-size="25" font-weight="700">✓  我负责模块联调与异常处理，并通过指标和反馈验证结果。</text>
+  </g>
+  <text x="90" y="1462" fill="#aeb7c3" font-size="26" font-family="Arial, Microsoft YaHei">细节、判断、取舍、结果，才是实习经历的可信证据。</text>
+</svg>
