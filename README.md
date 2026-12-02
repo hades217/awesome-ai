@@ -450,6 +450,8 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 
 ## 🏢 Companies & Research Labs
 
+* [Ludbee](https://ludbee.com/) — directory of commercial AI companies and their products, with dated, sourced figures.
+
 ### Foundation Model Labs
 
 * [Anthropic](https://www.anthropic.com/) — Claude; AI safety research.
