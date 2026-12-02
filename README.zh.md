@@ -181,6 +181,7 @@
 * [**Haystack (deepset)**](https://haystack.deepset.ai/) (25k ⭐) — 开源 LLM 框架。
 * [**Verba (Weaviate)**](https://github.com/weaviate/Verba) — RAG 聊天 UI。
 * [**Pathway**](https://github.com/pathwaycom/pathway) — 实时 RAG 管道。
+* [**Docling**](https://github.com/docling-project/docling) (71k ⭐) — 开源文档解析与结构化导出工具，适配 RAG 与生成式 AI。
 
 ### 向量数据库
 
