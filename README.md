@@ -187,6 +187,7 @@ Contributions welcome — open a PR or [open an issue](https://github.com/hades2
 * [**Cognita (TrueFoundry)**](https://github.com/truefoundry/cognita) — open-source RAG framework.
 * [**Verba (Weaviate)**](https://github.com/weaviate/Verba) — RAG chatbot UI on Weaviate.
 * [**Pathway**](https://github.com/pathwaycom/pathway) — real-time RAG and AI pipelines.
+* [**Docling**](https://github.com/docling-project/docling) (71k ⭐) — open-source document parsing and Markdown/JSON export for gen AI and RAG.
 
 ### Vector Databases
 
