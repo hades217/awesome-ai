@@ -579,6 +579,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Hume EVI**](https://www.hume.ai/) — emotion-aware voice AI.
 * [**Suno v4**](https://www.suno.ai/) — music generation.
 * [**Udio**](https://www.udio.com/) — music generation.
+* [VideoTranslator.org](https://videotranslator.org/) — AI video translation, bilingual subtitles, and dubbing up to 2 hours; pay-as-you-go from $2.
 
 ### Writing & Content
 
