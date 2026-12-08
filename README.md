@@ -526,6 +526,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [Mem](https://get.mem.ai/) — AI-organized note-taking.
 * [Sunsama](https://www.sunsama.com/) — daily planner with AI.
 * [Clay](https://clay.com/) — AI-powered CRM and outreach.
+* [Plainsay](https://plainsay.app) — open-source macOS menu bar dictation using on-device WhisperKit and Parakeet v3.
 
 ### Virtual Office & Remote Collaboration
 
