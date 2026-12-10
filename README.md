@@ -572,6 +572,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**HeyGen**](https://www.heygen.com/) — AI avatars and translation.
 * [**Synthesia**](https://www.synthesia.io/) — AI video for enterprise.
 * [**Descript**](https://www.descript.com/) — edit audio/video like a doc.
+* [**Vidmoat**](https://www.vidmoat.com) — hosted AI video editor: describe the edit in chat, review it on a real timeline, render MP4. Browser, Telegram and MCP.
 * [**SummaryTube**](https://summarytube.com) — AI summaries, key moments, and transcripts for YouTube videos.
 * [**VideoOverlayKit**](https://github.com/alichherawalla/video-overlay-kit) — renders 4-6s animated b-roll overlay mp4s for short-form social (LinkedIn / IG Reels / YouTube Shorts / TikTok). AI-driven via MCP: paste your script into Claude Code / Cursor / Codex, the model writes the scene spec and renders the mp4. Remotion + Tabler + Lottie. Free, MIT, local.
 * [**ElevenLabs**](https://elevenlabs.io/) ⭐ — voice cloning and synthesis.
