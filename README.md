@@ -515,6 +515,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Grok**](https://grok.com/) — xAI's assistant with X integration.
 * [**You.com**](https://you.com/) — AI search and chat.
 * [**Pi (Inflection)**](https://pi.ai/) — empathetic personal AI.
+* [**Jivam AI**](https://jivamai.com/) — desktop AI app for India: Sarvam-105B on Ola Krutrim Cloud, 22 Indian languages, free with your own API key.
 
 ### Productivity AI
 
