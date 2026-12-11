@@ -11,7 +11,7 @@
 
 Maintained since 2017 by [Lightman Wang](https://github.com/hades217) ([LinkedIn](https://www.linkedin.com/in/lightman-wang/)).
 
-Contributions welcome — open a PR or [start a discussion](https://github.com/hades217/awesome-ai/discussions). See [CONTRIBUTING.md](CONTRIBUTING.md).
+Contributions welcome — open a PR or [open an issue](https://github.com/hades217/awesome-ai/issues). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 **Legend**: ⭐ Editor's pick · 🔥 Hot in 2026 · 🆕 New this year · 🇨🇳 Chinese-focused · 🇦🇺 Australia-focused
 
@@ -187,6 +187,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Cognita (TrueFoundry)**](https://github.com/truefoundry/cognita) — open-source RAG framework.
 * [**Verba (Weaviate)**](https://github.com/weaviate/Verba) — RAG chatbot UI on Weaviate.
 * [**Pathway**](https://github.com/pathwaycom/pathway) — real-time RAG and AI pipelines.
+* [**Docling**](https://github.com/docling-project/docling) (71k ⭐) — open-source document parsing and Markdown/JSON export for gen AI and RAG.
 
 ### Vector Databases
 
@@ -207,7 +208,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Voyage AI**](https://www.voyageai.com/) ⭐ — top-quality general embeddings (acquired by MongoDB).
 * [**BGE (BAAI)**](https://huggingface.co/BAAI) 🇨🇳 — open-source embeddings, leaderboard contender.
 * [**Sentence Transformers**](https://www.sbert.net/) — open-source embeddings library.
-* [**Nomic Embed**](https://www.nomic.ai/embed) — open-source long-context embeddings.
+* [**Nomic Embed**](https://docs.nomic.ai/) — open-source long-context embeddings.
 * [**Mixedbread (mxbai-embed)**](https://www.mixedbread.ai/) — open-source embeddings.
 
 ---
@@ -317,8 +318,8 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 
 * [Machine Learning](https://www.coursera.org/learn/machine-learning) — *Stanford / Andrew Ng* — the classic.
 * [Deep Learning Specialization](https://www.coursera.org/specializations/deep-learning) — *deeplearning.ai* — neural nets, CNNs, RNNs, transformers.
-* [CS231n: Convolutional Neural Networks](http://cs231n.stanford.edu/) — *Stanford* — CV gold standard.
-* [CS224N: NLP with Deep Learning](http://web.stanford.edu/class/cs224n/) — *Stanford* — NLP foundations.
+* [CS231n: Convolutional Neural Networks](https://cs231n.stanford.edu/) — *Stanford* — CV gold standard.
+* [CS224N: NLP with Deep Learning](https://web.stanford.edu/class/cs224n/) — *Stanford* — NLP foundations.
 * [Practical Deep Learning for Coders](https://course.fast.ai/) — *fast.ai / Jeremy Howard* — top-down practical.
 * [3Blue1Brown — Neural Networks](https://www.3blue1brown.com/topics/neural-networks) — visual deep dive.
 
@@ -337,8 +338,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 
 * [Springboard AI/ML Career Track](https://www.springboard.com/courses/ai-machine-learning-career-track/) — US-focused online bootcamp with mentor.
 * [Bloomtech (formerly Lambda School)](https://bloomtech.com/) — US online bootcamp.
-* [Insight Data Science Fellows](https://insightfellows.com/) — fellowship for PhDs entering industry.
-* [Maven AI Engineering Cohorts](https://maven.com/topics/artificial-intelligence) — cohort-based courses by industry experts.
+* [Maven AI Engineering Cohorts](https://maven.com/) — cohort-based courses by industry experts.
 * [Zero to Mastery — AI/ML Career Path](https://zerotomastery.io/career-paths/) — online ML bootcamp.
 * [General Assembly Data Science Immersive](https://generalassemb.ly/) — full-time bootcamp, multiple cities.
 * [JR Academy AI Engineer Bootcamp](https://jracademy.ai/program-course/ai-engineer-bootcamp) — project-based AI engineering training covering RAG, agents and deployment.
@@ -362,7 +362,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 ### Specialized Topics
 
 * [Reinforcement Learning Course](https://www.davidsilver.uk/teaching/) — *David Silver / DeepMind*.
-* [CS285: Deep RL](http://rail.eecs.berkeley.edu/deeprlcourse/) — *UC Berkeley*.
+* [CS285: Deep RL](https://rail.eecs.berkeley.edu/deeprlcourse/) — *UC Berkeley*.
 * [Artificial Intelligence for Robotics](https://www.udacity.com/course/artificial-intelligence-for-robotics--cs373) — *Sebastian Thrun*.
 
 ### Interactive Engineering Labs
@@ -495,7 +495,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 
 ### AI Consulting & Implementation
 
-* [Slalom AI Practice](https://www.slalom.com/services/data-and-ai) — global consulting with AI practice.
+* [Slalom AI Practice](https://www.slalom.com/us/en/services/artificial-intelligence) — global consulting with AI practice.
 * [Boston Consulting Group X (BCG X)](https://www.bcg.com/x) — BCG's AI/digital build arm.
 * [Accenture AI](https://www.accenture.com/us-en/services/applied-intelligence-index) — large-scale AI transformation.
 * [Thoughtworks AI](https://www.thoughtworks.com/en-us/what-we-do/ai) — engineering-led AI delivery.
@@ -679,7 +679,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Latent Space Podcast**](https://www.latent.space/podcast) ⭐ — AI engineering deep dives.
 * [**Dwarkesh Podcast**](https://www.dwarkeshpatel.com/) ⭐ — AI researchers and founders.
 * [**The Lex Fridman Podcast**](https://lexfridman.com/podcast/) — long-form AI/tech conversations.
-* [**No Priors**](https://www.no-priors.com/) — Sarah Guo & Elad Gil on AI.
+* [**No Priors**](https://linktr.ee/nopriors) — Sarah Guo & Elad Gil on AI.
 * [**The TWIML AI Podcast**](https://twimlai.com/podcast/twimlai/) — This Week in ML & AI.
 * [**Practical AI**](https://changelog.com/practicalai) — applied AI for engineers.
 * [**Machine Learning Street Talk**](https://www.youtube.com/@MachineLearningStreetTalk) — academic ML discussions.
@@ -718,7 +718,6 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [Hugging Face Jobs](https://huggingface.co/jobs) — open-source AI roles.
 * [LinkedIn AI Engineer search](https://www.linkedin.com/jobs/search/?keywords=AI%20Engineer) — global AI jobs.
 * [WhoIsHiring (HN)](https://hnhiring.com/) — Hacker News hiring threads.
-* [Cracked Engineers](https://www.crackedengineers.com/) — hand-picked tech jobs.
 * [Built In](https://builtin.com/jobs) — US tech jobs by city.
 * [levels.fyi](https://www.levels.fyi/) — comp benchmarking.
 * For region-specific jobs, see [🌍 AI Scene by Country](#-ai-scene-by-country).
@@ -731,7 +730,6 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 
 * [San Francisco AI Meetup](http://www.meetup.com/superintelligencemeetup/) — SF community.
 * [New York AI](http://newyork.ai/) — NYC community.
-* [Seattle AI](http://seattle.city.ai/) — Seattle community.
 * [London AI](http://www.london.ai/) — London community.
 * [Amsterdam AI](http://amsterdam.ai/) — Amsterdam community.
 * [Hong Kong AI](http://hkg.ai/) — HK community.
@@ -749,14 +747,13 @@ For JR Academy AI Circle city pages in Australia, Singapore, Malaysia, China, th
 **Universities & Research**
 * [Stanford AI Lab (SAIL)](https://ai.stanford.edu/) — academic AI research.
 * [MIT CSAIL](https://www.csail.mit.edu/) — Computer Science and AI Lab.
-* [Carnegie Mellon LTI / MLD](https://www.cmu.edu/ai/) — Language Technologies / ML departments.
+* [Carnegie Mellon LTI / MLD](https://www.lti.cs.cmu.edu/) — Language Technologies / ML departments.
 * [UC Berkeley BAIR](https://bair.berkeley.edu/) — Berkeley AI Research.
-* [Princeton NLP](https://nlp.princeton.edu/) — academic groups.
+* [Princeton NLP](https://princeton-nlp.github.io/) — academic groups.
 
 **Bootcamps & Career Programs**
 * [Springboard AI/ML Career Track](https://www.springboard.com/courses/ai-machine-learning-career-track/) — online AI bootcamp.
 * [Bloomtech](https://bloomtech.com/) — online tech bootcamp.
-* [Insight Data Science Fellows](https://insightfellows.com/) — fellowship for PhDs entering industry.
 * [Recurse Center](https://www.recurse.com/) — self-directed programmer retreat (NYC).
 * [Anthropic Fellowship](https://www.anthropic.com/careers) — Anthropic's research fellowship.
 
@@ -798,7 +795,6 @@ For JR Academy AI Circle city pages in Australia, Singapore, Malaysia, China, th
 * [慕课网 / 网易云课堂](https://www.imooc.com/) — 综合在线课程.
 * [量子位 (QbitAI)](https://www.qbitai.com/) — AI 资讯媒体.
 * [机器之心 (Synced)](https://www.jiqizhixin.com/) — AI 研究资讯.
-* [PaperWeekly](https://www.paperweekly.site/) — 论文阅读社区.
 * [Datawhale](https://www.datawhale.cn/) — 开源 AI 学习社区.
 
 **Communities**
@@ -808,7 +804,7 @@ For JR Academy AI Circle city pages in Australia, Singapore, Malaysia, China, th
 ### 🇦🇺 Australia
 
 **Universities & Education**
-* [University of Sydney — AI & ML](https://www.sydney.edu.au/engineering/study/areas-of-study/computer-science.html) — academic programs.
+* [University of Sydney — AI & ML](https://www.sydney.edu.au/engineering/schools/school-of-computer-science.html) — academic programs.
 * [UNSW AI Institute](https://www.ai.unsw.edu.au/) — research-led AI education.
 * [University of Melbourne — AI](https://study.unimelb.edu.au/find/courses/major/artificial-intelligence/) — academic programs.
 * [Monash University — Data Science & AI](https://www.monash.edu/it/study) — academic programs.
@@ -870,7 +866,7 @@ For JR Academy AI Circle city pages in Australia, Singapore, Malaysia, China, th
 
 * [JR Academy Kuala Lumpur AI Circle](https://jracademy.ai/ai-circle/city/kuala-lumpur/) — local AI community events and registration.
 * [AI Malaysia Meetup](https://www.meetup.com/topics/artificial-intelligence/my/) — local meetups.
-* [Google Developer Groups KL](https://gdg.community.dev/gdg-cloud-kuala-lumpur/) — including AI/ML events.
+* [Google Developer Groups KL](https://gdg.community.dev/gdg-kuala-lumpur/) — including AI/ML events.
 * [PyData KL](https://www.meetup.com/PyData-KL/) — Python + data community.
 
 ### 🇸🇬 Singapore
@@ -914,9 +910,9 @@ For JR Academy AI Circle city pages in Australia, Singapore, Malaysia, China, th
 * [**Physical Intelligence (Pi)**](https://www.physicalintelligence.company/) 🆕 — robotics foundation models.
 * [**Skild AI**](https://www.skild.ai/) 🆕 — general-purpose robotics intelligence.
 * [**Sanctuary AI Phoenix**](https://www.sanctuary.ai/) — humanoid robot.
-* [**DJI**](http://www.dji.com/) — drones.
+* [**DJI**](https://www.dji.com/global) — drones.
 * [**Aerodyne**](https://www.aerodyne.group/) 🇲🇾 — drone AI; Malaysia.
-* [**iRobot**](http://www.irobot.com/) — Roomba.
+* [**iRobot**](https://www.irobot.com/) — Roomba.
 
 ### Robotics frameworks
 

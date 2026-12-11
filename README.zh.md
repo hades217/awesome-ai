@@ -11,7 +11,7 @@
 
 自 2017 年起由 [Lightman Wang](https://github.com/hades217)（[LinkedIn](https://www.linkedin.com/in/lightman-wang/)）维护。
 
-欢迎贡献 —— 提交 PR 或在 [Discussions](https://github.com/hades217/awesome-ai/discussions) 讨论。详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+欢迎贡献 —— 提交 PR 或发起 [Issue](https://github.com/hades217/awesome-ai/issues) 讨论。详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 **图例**：⭐ 编辑精选 · 🔥 2026 火热 · 🆕 今年新增 · 🇨🇳 中文圈重点 · 🇦🇺 澳洲
 
@@ -31,7 +31,7 @@
 | ⚡ **推理 / 部署** | [Ollama](https://ollama.com/)（本地）· [vLLM](https://github.com/vllm-project/vllm)（生产）· [SGLang](https://github.com/sgl-project/sglang)（结构化输出最快） |
 | 🎓 **免费课** | [Karpathy 神经网络从零到一](https://karpathy.ai/zero-to-hero.html) · [HuggingFace Agents 课程](https://huggingface.co/learn/agents-course) |
 | 🇨🇳 **中文学习平台** | [极客时间](https://time.geekbang.org/) · [慕课网](https://www.imooc.com/) · [Datawhale](https://www.datawhale.cn/)（开源社区） |
-| 📰 **必关注资讯** | [量子位 QbitAI](https://www.qbitai.com/) · [机器之心 Synced](https://www.jiqizhixin.com/) · [PaperWeekly](https://www.paperweekly.site/) |
+| 📰 **必关注资讯** | [量子位 QbitAI](https://www.qbitai.com/) · [机器之心 Synced](https://www.jiqizhixin.com/) · [新智元](https://www.aiera.com.cn/) |
 | 📺 **B 站 UP（中文 AI）** | [跟李沐学AI](https://space.bilibili.com/1567748478) · [王树森](https://space.bilibili.com/1369507485) · [沈向洋](https://space.bilibili.com/3494360438008678) · [林亦LYi](https://space.bilibili.com/19957558) |
 | 📖 **必看书** | *[AI Engineering](https://www.oreilly.com/library/view/ai-engineering/9781098166298/)*（Chip Huyen）· *[从零构建大模型](https://www.manning.com/books/build-a-large-language-model-from-scratch)*（Sebastian Raschka）|
 | 🧬 **必读论文** | [Attention Is All You Need (2017)](https://arxiv.org/abs/1706.03762) — Transformer 起点 |
@@ -124,7 +124,7 @@
 * [**Cline**](https://github.com/cline/cline) (61k ⭐) — VS Code 自主编程 Agent。
 * [**Trae (字节)**](https://www.trae.ai/) 🇨🇳 🆕 — 字节出品 AI IDE。
 * [**通义灵码 (Alibaba)**](https://lingma.aliyun.com/) 🇨🇳 — 阿里通义灵码 IDE 插件。
-* [**腾讯云 AI 助手**](https://cloud.tencent.com/product/coding-copilot) 🇨🇳 — 腾讯云 CodeBuddy。
+* [**腾讯云代码助手 CodeBuddy**](https://copilot.tencent.com/) 🇨🇳 — 腾讯云 AI 编程助手。
 * [**Bolt.new**](https://bolt.new/) — 浏览器全栈 Web 应用生成。
 * [**v0 (Vercel)**](https://v0.dev/) — AI UI 生成（输出 React/Next.js）。
 * [**Lovable**](https://lovable.dev/) — AI 应用搭建。
@@ -181,6 +181,7 @@
 * [**Haystack (deepset)**](https://haystack.deepset.ai/) (25k ⭐) — 开源 LLM 框架。
 * [**Verba (Weaviate)**](https://github.com/weaviate/Verba) — RAG 聊天 UI。
 * [**Pathway**](https://github.com/pathwaycom/pathway) — 实时 RAG 管道。
+* [**Docling**](https://github.com/docling-project/docling) (71k ⭐) — 开源文档解析与结构化导出工具，适配 RAG 与生成式 AI。
 
 ### 向量数据库
 
@@ -304,9 +305,8 @@
 ### 求职导向训练营
 
 * [Springboard AI/ML 培训](https://www.springboard.com/courses/ai-machine-learning-career-track/) — 美国线上培训营 + 导师。
-* [Maven AI Engineering 系列](https://maven.com/topics/artificial-intelligence) — 业内专家小班课。
+* [Maven AI Engineering 系列](https://maven.com/) — 业内专家小班课。
 * [Bloomtech](https://bloomtech.com/) — 美国线上培训营。
-* [Insight Data Science Fellows](https://insightfellows.com/) — 博士转工业界 fellowship。
 * [JR Academy AI Engineer Bootcamp](https://jracademy.ai/program-course/ai-engineer-bootcamp) — 项目制 AI 工程训练，涵盖 RAG、Agent 与部署。
 * [JR Academy AI Engineer 全栈项目班](https://jracademy.ai/program-course/web-code-bootcamp-or-learn-to-code-1) — 全栈 AI 工程项目实践。
 * [Recurse Center](https://www.recurse.com/) — 自驱学习营（NYC）。
@@ -465,7 +465,7 @@
 
 ### AI 咨询与落地
 
-* [Slalom AI Practice](https://www.slalom.com/services/data-and-ai)
+* [Slalom AI Practice](https://www.slalom.com/us/en/services/artificial-intelligence)
 * [BCG X](https://www.bcg.com/x)
 * [Accenture AI](https://www.accenture.com/us-en/services/applied-intelligence-index)
 * [Thoughtworks AI](https://www.thoughtworks.com/en-us/what-we-do/ai)
@@ -548,7 +548,7 @@
 * [Grammarly](https://www.grammarly.com/) — 英文写作助手。
 * [Sudowrite](https://www.sudowrite.com/) — 小说写作 AI。
 * [秘塔写作猫](https://xiezuocat.com/) 🇨🇳 — 中文写作助手。
-* [万彩 AI](https://ai.animiz.cn/) 🇨🇳 — AI 内容创作。
+* [万彩 AI](https://ai.kezhan365.com/) 🇨🇳 — AI 内容创作。
 
 ### 教育
 
@@ -603,7 +603,7 @@
 
 * [Harvey AI](https://www.harvey.ai/)
 * [Spellbook](https://www.spellbook.legal/) — 合同审核 AI。
-* [幂律智能 Mega AI](https://www.megalaw.cn/) 🇨🇳 — 国内法律 AI。
+* [幂律智能 PowerLaw AI](https://powerlaw.ai/) 🇨🇳 — 国内法律 AI。
 
 ### 优惠与学生福利
 
@@ -617,7 +617,6 @@
 
 * [**量子位 QbitAI**](https://www.qbitai.com/) ⭐ — 中文 AI 资讯第一档。
 * [**机器之心 Synced**](https://www.jiqizhixin.com/) ⭐ — AI 研究资讯。
-* [**PaperWeekly**](https://www.paperweekly.site/) — 论文阅读社区。
 * [**Datawhale 公众号**](https://www.datawhale.cn/) — 开源 AI 学习社区。
 * [**新智元**](https://www.aiera.com.cn/) — AI 综合媒体。
 * [**赛博禅心**](https://www.zhihu.com/people/saibochanxin) — 知乎 AI 原创深度。
@@ -646,7 +645,7 @@
 * [**Latent Space Podcast**](https://www.latent.space/podcast) ⭐
 * [**Dwarkesh Podcast**](https://www.dwarkeshpatel.com/) ⭐
 * [**Lex Fridman Podcast**](https://lexfridman.com/podcast/)
-* [**No Priors**](https://www.no-priors.com/)
+* [**No Priors**](https://linktr.ee/nopriors)
 * [**Practical AI**](https://changelog.com/practicalai)
 
 ### 资讯站
@@ -706,7 +705,7 @@
 * [**NeurIPS 北京 / 上海 Meetup**](https://neurips.cc/) — 中国分会场。
 * [**智源大会 BAAI Conference**](https://www.baai.ac.cn/) — 北京智源年会。
 * [**云栖大会 (阿里)**](https://yunqi.aliyun.com/) — AI / 云。
-* [**腾讯全球数字生态大会**](https://summit.tencent.com/) — 腾讯 AI / 云。
+* [**腾讯全球数字生态大会**](https://des.cloud.tencent.com/) — 腾讯 AI / 云。
 * [**百度世界大会**](https://www.baidu.com/) — 百度 AI 年会。
 
 ---
@@ -719,7 +718,6 @@
 * [HuggingFace Jobs](https://huggingface.co/jobs) — 开源 AI 岗位。
 * [LinkedIn AI Engineer 搜索](https://www.linkedin.com/jobs/search/?keywords=AI%20Engineer)
 * [WhoIsHiring (HN)](https://hnhiring.com/) — Hacker News 招聘合集。
-* [Cracked Engineers](https://www.crackedengineers.com/) — 精选科技岗位。
 * [Built In](https://builtin.com/jobs) — 美国按城市分类。
 * [levels.fyi](https://www.levels.fyi/) — 美国薪资数据。
 
@@ -764,7 +762,7 @@
 * 极客时间 / 慕课网 / 网易云课堂 / Datawhale / 蓝桥云课 / 腾讯云开发者实验室 / 阿里云开发者学堂
 
 **资讯**
-* 量子位 / 机器之心 / PaperWeekly / 新智元
+* 量子位 / 机器之心 / 新智元
 
 **社区**
 
@@ -775,14 +773,13 @@
 **大学与研究**
 * [Stanford AI Lab (SAIL)](https://ai.stanford.edu/)
 * [MIT CSAIL](https://www.csail.mit.edu/)
-* [Carnegie Mellon LTI / MLD](https://www.cmu.edu/ai/)
+* [Carnegie Mellon LTI / MLD](https://www.lti.cs.cmu.edu/)
 * [UC Berkeley BAIR](https://bair.berkeley.edu/)
-* [Princeton NLP](https://nlp.princeton.edu/)
+* [Princeton NLP](https://princeton-nlp.github.io/)
 
 **训练营**
 * [Springboard AI/ML](https://www.springboard.com/courses/ai-machine-learning-career-track/)
 * [Bloomtech](https://bloomtech.com/)
-* [Insight Data Science Fellows](https://insightfellows.com/)
 * [Recurse Center](https://www.recurse.com/) — NYC 自驱学习营。
 
 **社区**
@@ -795,7 +792,7 @@
 ### 🇦🇺 澳洲
 
 **大学**
-* [Sydney Uni AI & ML](https://www.sydney.edu.au/engineering/study/areas-of-study/computer-science.html)
+* [Sydney Uni AI & ML](https://www.sydney.edu.au/engineering/schools/school-of-computer-science.html)
 * [UNSW AI Institute](https://www.ai.unsw.edu.au/)
 * [Melbourne Uni AI](https://study.unimelb.edu.au/find/courses/major/artificial-intelligence/)
 * [Monash University Data Science & AI](https://www.monash.edu/it/study)
