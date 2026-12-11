@@ -31,7 +31,6 @@ body:
     attributes:
       label: Suggested Section
       options:
-        - 🇦🇺 Australia AI Scene
         - Foundation Models & APIs
         - AI Coding Tools
         - Agent Frameworks & MCP
@@ -39,16 +38,18 @@ body:
         - LLM Inference & Hosting
         - LLM Ops & Observability
         - Fine-Tuning & Training
+        - Development Frameworks
         - Courses & Learning Paths
         - Books, Papers & Blogs
         - Companies & Research Labs
         - Personal AI Tools
         - Specialized AI Tools
-        - Development Frameworks
         - News, Newsletters & Podcasts
         - Events & Conferences
         - AI Jobs
         - AI Communities by City
+        - 🌍 AI Scene by Country (e.g., Australia, USA, China, Malaysia, Singapore, UK)
+        - 🤖 Robotics & Embodied AI
         - Other (please specify in description)
     validations:
       required: true
