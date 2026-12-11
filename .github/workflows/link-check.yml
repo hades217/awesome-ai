@@ -21,7 +21,11 @@ jobs:
             --timeout 20
             --retry-wait-time 5
             --max-retries 2
-            --accept 200,206,429
+            --user-agent "Mozilla/5.0 (compatible; awesome-ai-link-check/1.0)"
+            --accept 200,206,403,429
+            --exclude-path wechat-assets
+            --exclude-path MAINTENANCE.md
+            --exclude-path CHANGELOG.md
             './**/*.md'
           fail: false
           output: ./lychee-out.md

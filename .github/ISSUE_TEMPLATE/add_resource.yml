@@ -8,7 +8,7 @@ body:
       value: |
         Thanks for suggesting an addition! Please fill out the details below.
 
-        💡 **Tip**: For most additions, opening a PR directly is faster — see [CONTRIBUTING.md](../blob/master/CONTRIBUTING.md).
+        💡 **Tip**: For most additions, opening a PR directly is faster — see [CONTRIBUTING.md](https://github.com/hades217/awesome-ai/blob/master/CONTRIBUTING.md).
 
   - type: input
     id: name
@@ -87,5 +87,5 @@ body:
           required: true
         - label: The project has been active in the last 12 months
           required: true
-        - label: I read the [contributing guidelines](../blob/master/CONTRIBUTING.md)
+        - label: I read the [contributing guidelines](https://github.com/hades217/awesome-ai/blob/master/CONTRIBUTING.md)
           required: true

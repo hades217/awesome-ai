@@ -25,7 +25,7 @@ For style and contribution rules, see CONTRIBUTING.md.
 - [ ] Description is ≤ 100 chars, no marketing language
 - [ ] Added to the correct section
 - [ ] Trailing whitespace stripped
-- [ ] I read [CONTRIBUTING.md](../blob/master/CONTRIBUTING.md) and abide by [CODE_OF_CONDUCT.md](../blob/master/CODE_OF_CONDUCT.md)
+- [ ] I read [CONTRIBUTING.md](https://github.com/hades217/awesome-ai/blob/master/CONTRIBUTING.md) and abide by [CODE_OF_CONDUCT.md](https://github.com/hades217/awesome-ai/blob/master/CODE_OF_CONDUCT.md)
 
 ## Disclosure
 
