@@ -230,6 +230,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**RunPod**](https://www.runpod.io/) — GPU cloud for AI.
 * [**Lambda Cloud**](https://lambdalabs.com/) — GPU cloud focused on AI.
 * [**Cerebras Inference**](https://inference.cerebras.ai/) 🆕 — wafer-scale fastest inference.
+* [Outrun](https://outrun.to) — Prepaid OpenAI-compatible API. One key for 100+ text, image and video models. No subscription.
 
 ---
 
