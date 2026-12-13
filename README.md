@@ -526,6 +526,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [Mem](https://get.mem.ai/) — AI-organized note-taking.
 * [Sunsama](https://www.sunsama.com/) — daily planner with AI.
 * [Clay](https://clay.com/) — AI-powered CRM and outreach.
+* [TulipFarm](https://tulipfarm.ai/) — open-source workspace where AI agents run business tables and workflows, with human approvals.
 
 ### Virtual Office & Remote Collaboration
 
