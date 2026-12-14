@@ -560,6 +560,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Canva Magic Studio**](https://www.canva.com/magic-studio/) — AI design tools.
 * [**Figma AI / Make**](https://www.figma.com/ai/) — AI in Figma.
 * [**Photoshop Firefly**](https://www.adobe.com/products/photoshop/ai.html) — Adobe's generative fill.
+* [**Tattoo Stencil Online**](https://tattoostencilonline.com/) — browser-based photo-to-tattoo stencil converter and AI stencil studio with local virtual skin try-on and 1:1 calibrated thermal PDF export.
 
 ### Video & Audio
 
