@@ -445,6 +445,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Google Research Blog**](https://research.google/blog/) — Google AI research.
 * [**Hugging Face Blog**](https://huggingface.co/blog) — open-source AI updates.
 * [**One Useful Thing (Ethan Mollick)**](https://www.oneusefulthing.org/) — practical AI essays for non-engineers.
+* [**Awesome AI Papers**](https://awesome.papernotes.org/en/) — bilingual (EN/ZH) deep-reading notes for 131 landmark AI papers (1958–2026) with method breakdowns, failed baselines, idea lineage, and modern perspectives ([GitHub](https://github.com/zhaoyang97/awesome-papers)).
 
 ---
 
