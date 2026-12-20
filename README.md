@@ -526,6 +526,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [Mem](https://get.mem.ai/) — AI-organized note-taking.
 * [Sunsama](https://www.sunsama.com/) — daily planner with AI.
 * [Clay](https://clay.com/) — AI-powered CRM and outreach.
+* [ReMynd](https://remyndai.com/) — macOS app with local photographic memory for you and your AI agents, local transcription and MCP.
 
 ### Virtual Office & Remote Collaboration
 
