@@ -569,6 +569,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Pika 2.0**](https://pika.art/) — text-to-video.
 * [**Hailuo 02 (MiniMax)**](https://hailuoai.video/) 🇨🇳 — strong video gen.
 * [**Kling AI**](https://klingai.com/) 🇨🇳 — Kuaishou's video gen.
+* [**MakeAIVideo**](https://makeaivideo.ai/) — AI video generation for AI agents over MCP (script, voiceover, captions, music) plus a web app; posts to TikTok, Instagram and YouTube.
 * [**HeyGen**](https://www.heygen.com/) — AI avatars and translation.
 * [**Synthesia**](https://www.synthesia.io/) — AI video for enterprise.
 * [**Descript**](https://www.descript.com/) — edit audio/video like a doc.
