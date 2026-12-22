@@ -587,6 +587,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [Copy.ai](https://www.copy.ai/) — AI marketing copy.
 * [Grammarly](https://www.grammarly.com/) — AI writing assistant.
 * [Sudowrite](https://www.sudowrite.com/) — AI for fiction writers.
+* [Quarry MCP](https://thestoryshack.com/writer/ai-assisted-writing/) — Check story continuity against character notes with an external AI assistant.
 * [Lex](https://lex.page/) — AI writing app for thinkers.
 
 ### Health / Medical
