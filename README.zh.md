@@ -655,6 +655,7 @@
 * [ArXiv (cs.CL / cs.AI)](https://arxiv.org/list/cs.AI/recent) — 论文预印。
 * [Papers with Code](https://paperswithcode.com/) — 论文 + 实现。
 * [机器之心 / 量子位](https://www.jiqizhixin.com/) 🇨🇳 — 国内综合。
+* [用AI的](https://yongai.de) 🇨🇳 — 每日 AI 一线实战阅读榜，译成中文并提炼评论区。
 
 ---
 
