@@ -229,6 +229,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Modal**](https://modal.com/) — serverless GPU for AI workloads.
 * [**RunPod**](https://www.runpod.io/) — GPU cloud for AI.
 * [**Lambda Cloud**](https://lambdalabs.com/) — GPU cloud focused on AI.
+* [Apidly](https://apidly.com) — Managed GPU servers for AI, billed by the second, with an API, CLI and MCP server.
 * [**Cerebras Inference**](https://inference.cerebras.ai/) 🆕 — wafer-scale fastest inference.
 
 ---
