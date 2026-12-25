@@ -515,6 +515,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Grok**](https://grok.com/) — xAI's assistant with X integration.
 * [**You.com**](https://you.com/) — AI search and chat.
 * [**Pi (Inflection)**](https://pi.ai/) — empathetic personal AI.
+* [Seb AI](https://sebaioffical.lovable.app) — free AI chat, no sign-up, free models + API.
 
 ### Productivity AI
 
