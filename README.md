@@ -58,7 +58,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 15. [🎤 Events & Conferences](#-events--conferences)
 16. [💼 AI Jobs](#-ai-jobs)
 17. [🌐 AI Communities by City](#-ai-communities-by-city)
-18. [🌍 AI Scene by Country](#-ai-scene-by-country) — USA, China, Australia, Malaysia, Singapore, UK
+18. [🌍 AI Scene by Country](#-ai-scene-by-country) — USA, China, Australia, Malaysia, Singapore, UK, France
 19. [🤖 Robotics & Embodied AI](#-robotics--embodied-ai)
 20. [Contributing](#contributing)
 
@@ -900,6 +900,15 @@ For JR Academy AI Circle city pages in Australia, Singapore, Malaysia, China, th
 **Communities**
 
 * [JR Academy London AI Circle](https://jracademy.ai/ai-circle/city/london/) — coming soon; city community page.
+
+### 🇫🇷 France
+
+**Research & Ecosystem**
+* [Mistral AI](https://mistral.ai/) – Leading European open-weights and frontier AI lab based in Paris.
+* [Hugging Face](https://huggingface.co/) – Co-founded by French engineers; the global hub for open-source models and datasets.
+* [Inria](https://www.inria.fr/) – French national research institute for digital science and AI.
+* [Station F](https://stationf.co/) – World's largest startup campus in Paris, hosting major AI startups and programs.
+
 
 > Adding a country? Open a PR. Helpful info: top universities, AI companies, hiring resources, communities, and (if relevant) visa pathways.
 
