@@ -622,6 +622,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 
 * [JR Academy Cert Master](https://jracademy.ai/tools/cert-master) — AI-assisted IT certification study, screenshot explanations and practice review.
 * [JR Academy Certification Hub](https://jracademy.ai/certifications) — IT certification guides, question banks and mock-exam entry points.
+* [Certified AI Consultant Program](https://szymonpaluch.com/certified-ai-consultant-program) — AI consultants apply to join this paid Claude exam study group. Exam fees are separate.
 
 #### Kids & School Learning
 
