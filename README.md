@@ -657,6 +657,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 ### Deals & Student Benefits
 
 * [JR Academy AU Deals](https://deals.jracademy.ai/) — Australian deals, free resources and student benefits; check each offer's eligibility.
+* [Artistik](https://artistik.ai) — Turns a written idea into a book, audiobook, podcast, comic, song or short video.
 
 ---
 
