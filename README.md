@@ -113,6 +113,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**GitHub Copilot**](https://github.com/features/copilot) — original AI pair programmer; now agent + Workspace + Spark.
 * [**Windsurf**](https://codeium.com/windsurf) — Codeium's AI editor (acquired by Cognition).
 * [**Aider**](https://aider.chat/) (44k ⭐) — open-source AI pair programmer in your terminal.
+* [**Alook**](https://alook.ai/) — open-source (Apache-2.0) team and community chat workspace where humans and local coding agents (Claude Code, Codex, OpenCode, Cursor CLI) collaborate in shared channels with zero per-seat fees.
 * [**Continue**](https://continue.dev/) (33k ⭐) — open-source AI coding assistant for VS Code / JetBrains.
 * [**Cline**](https://github.com/cline/cline) (61k ⭐) — autonomous coding agent for VS Code.
 * [**Zed AI**](https://zed.dev/ai) 🆕 — high-performance editor with native AI agent.
