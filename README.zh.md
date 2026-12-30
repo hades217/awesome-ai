@@ -323,6 +323,7 @@
 * [JR Academy AI Engineer Hub](https://jracademy.ai/learn/ai-engineer) — 免费章节式学习路径，含 MCP / RAG / Agent / 部署 + 实战 lab。
 * [JR Academy Prompt Master Hub](https://jracademy.ai/learn/prompt-master) — 免费 Prompt 工程章节式 hub。
 * [JR Academy Vibe Coding](https://jracademy.ai/learn/vibe-coding) — 现代 AI 增强开发（Cursor / Claude Code）。
+* [How Do AI Agents Work](https://www.howdoaiagentswork.com/) — 免费可视化 AI Agent 入门指南，图解感知、推理、规划、工具调用与反馈闭环。
 
 ### 交互工程实验室
 
