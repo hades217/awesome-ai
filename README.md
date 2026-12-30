@@ -515,6 +515,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Grok**](https://grok.com/) — xAI's assistant with X integration.
 * [**You.com**](https://you.com/) — AI search and chat.
 * [**Pi (Inflection)**](https://pi.ai/) — empathetic personal AI.
+* [Automatio](https://automatio.ai/) — AI agent for automation, coding and research in one chat.
 
 ### Productivity AI
 
