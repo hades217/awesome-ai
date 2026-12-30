@@ -357,6 +357,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [JR Academy AI Engineer Hub](https://jracademy.ai/learn/ai-engineer) — free chapter-based learning path: MCP, RAG, agents, deployment, with hands-on labs.
 * [JR Academy Prompt Master Hub](https://jracademy.ai/learn/prompt-master) — free prompt engineering chapter-based hub.
 * [JR Academy Vibe Coding](https://jracademy.ai/learn/vibe-coding) — modern AI-augmented development with Cursor / Claude Code.
+* [How Do AI Agents Work](https://www.howdoaiagentswork.com/) — free visual beginner's guide to the perceive-reason-plan-act-feedback loop, tool calling, memory, and agent architectures.
 * [Awesome AI Engineer (community list)](https://github.com/dair-ai/Mathematics-for-ML) — math foundations.
 
 ### Specialized Topics
