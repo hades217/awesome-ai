@@ -579,6 +579,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Hume EVI**](https://www.hume.ai/) — emotion-aware voice AI.
 * [**Suno v4**](https://www.suno.ai/) — music generation.
 * [**Udio**](https://www.udio.com/) — music generation.
+* [Marly Studio](https://marly.studio/) - Turns long videos into captioned vertical clips; 1h/week free without signup, watermarked.
 
 ### Writing & Content
 
