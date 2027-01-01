@@ -594,6 +594,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [Ada Health](https://ada.com/) — symptom assessment.
 * [Abridge](https://www.abridge.com/) ⭐ — clinical documentation AI; widely deployed in US health systems.
 * [Suki AI](https://www.suki.ai/) — voice-enabled clinical AI.
+* [KnownPet](https://knownpet.com/) — AI pet health & nutrition advisor with photo label scanning and free dog/cat safety tools.
 
 ### Finance
 
