@@ -526,6 +526,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [Mem](https://get.mem.ai/) — AI-organized note-taking.
 * [Sunsama](https://www.sunsama.com/) — daily planner with AI.
 * [Clay](https://clay.com/) — AI-powered CRM and outreach.
+* [DailyVox](https://getdailyvox.com/?utm_source=hades217-awesome-ai&utm_medium=listing) — voice journal for iPhone and Android; transcription runs on the device.
 
 ### Virtual Office & Remote Collaboration
 
